@@ -1,6 +1,6 @@
 <?php
 
-namespace CodeCraft\LaravelDeepLink\Http\Controllers;
+namespace KodeVia\LaravelDeepLink\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\Routing\Controller;
 use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
-use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
+use KodeVia\LaravelDeepLink\Services\DeepLinkService;
 
 class LinkController extends Controller
 {

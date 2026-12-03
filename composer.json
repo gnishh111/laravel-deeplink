@@ -25,21 +25,21 @@
     },
     "autoload": {
         "psr-4": {
-            "CodeCraft\\LaravelDeepLink\\": "src/"
+            "KodeVia\\LaravelDeepLink\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "CodeCraft\\LaravelDeepLink\\Tests\\": "tests/"
+            "KodeVia\\LaravelDeepLink\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "CodeCraft\\LaravelDeepLink\\DeepLinkServiceProvider"
+                "KodeVia\\LaravelDeepLink\\DeepLinkServiceProvider"
             ],
             "aliases": {
-                "DeepLink": "CodeCraft\\LaravelDeepLink\\Facades\\DeepLink"
+                "DeepLink": "KodeVia\\LaravelDeepLink\\Facades\\DeepLink"
             }
         }
     },

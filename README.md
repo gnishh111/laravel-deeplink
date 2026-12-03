@@ -1,4 +1,4 @@
-# codecraft/laravel-deeplink
+# kodevia/laravel-deeplink
 
 Reusable Laravel package for short deep links, Android App Links (`/.well-known/assetlinks.json`), iOS Universal Links (`/.well-known/apple-app-site-association`), and branded store fallback pages.
 
@@ -22,7 +22,7 @@ Add the repository to your Laravel app's `composer.json`:
 Then install and migrate:
 
 ```bash
-composer require codecraft/laravel-deeplink
+composer require kodevia/laravel-deeplink
 php artisan migrate
 ```
 
@@ -62,8 +62,8 @@ location ^~ /.well-known/ {
 ## 4. Usage
 
 ```php
-use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
-use CodeCraft\LaravelDeepLink\Facades\DeepLink;
+use KodeVia\LaravelDeepLink\Services\DeepLinkService;
+use KodeVia\LaravelDeepLink\Facades\DeepLink;
 
 // Via dependency injection / container
 $referral = app(DeepLinkService::class)->forReferral($user->id, $user->referral_code);
@@ -84,5 +84,5 @@ php artisan vendor:publish --tag=deeplink-migrations
 ## 6. Migrating from App-Specific Code
 
 1. Remove the old `App\Http\Controllers\API\LinkController`, `App\Services\DeepLinkService`, `config/deeplink.php` (unless customized), and the manual `deep-links` / `.well-known` routes from `routes/api.php` and `routes/web.php`.
-2. Update any imports from `App\Services\DeepLinkService` to `CodeCraft\LaravelDeepLink\Services\DeepLinkService` (and switch `forUserReferral($user)` to `forReferral($user->id, $user->referral_code)` or keep `forUserReferral($user)`).
+2. Update any imports from `App\Services\DeepLinkService` to `KodeVia\LaravelDeepLink\Services\DeepLinkService` (and switch `forUserReferral($user)` to `forReferral($user->id, $user->referral_code)` or keep `forUserReferral($user)`).
 3. If your existing `deep_links` table already exists, the package migration safely skips creating it.

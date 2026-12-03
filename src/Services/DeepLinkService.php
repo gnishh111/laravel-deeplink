@@ -1,6 +1,6 @@
 <?php
 
-namespace CodeCraft\LaravelDeepLink\Services;
+namespace KodeVia\LaravelDeepLink\Services;
 
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;

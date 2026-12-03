@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use CodeCraft\LaravelDeepLink\Http\Controllers\LinkController;
+use KodeVia\LaravelDeepLink\Http\Controllers\LinkController;
 
 $prefix = trim((string) config('deeplink.route_prefix', 'l'), '/');
 $redirectPath = $prefix !== '' ? "{$prefix}/{code}" : '{code}';

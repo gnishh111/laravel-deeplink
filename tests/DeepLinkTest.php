@@ -1,9 +1,9 @@
 <?php
 
-namespace CodeCraft\LaravelDeepLink\Tests;
+namespace KodeVia\LaravelDeepLink\Tests;
 
 use Illuminate\Foundation\Auth\User;
-use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
+use KodeVia\LaravelDeepLink\Services\DeepLinkService;
 
 class DeepLinkTest extends TestCase
 {

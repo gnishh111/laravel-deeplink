@@ -1,9 +1,9 @@
 <?php
 
-namespace CodeCraft\LaravelDeepLink;
+namespace KodeVia\LaravelDeepLink;
 
 use Illuminate\Support\ServiceProvider;
-use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
+use KodeVia\LaravelDeepLink\Services\DeepLinkService;
 
 class DeepLinkServiceProvider extends ServiceProvider
 {
@@ -11,7 +11,7 @@ class DeepLinkServiceProvider extends ServiceProvider
     {
         $this->mergeConfigFrom(__DIR__ . '/../config/deeplink.php', 'deeplink');
 
-        $this->app->singleton(DeepLinkService::class, fn () => new DeepLinkService());
+        $this->app->singleton(DeepLinkService::class, fn() => new DeepLinkService());
         $this->app->alias(DeepLinkService::class, 'deeplink');
     }
 

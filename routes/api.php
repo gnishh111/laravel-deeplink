@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use CodeCraft\LaravelDeepLink\Http\Controllers\LinkController;
+use KodeVia\LaravelDeepLink\Http\Controllers\LinkController;
 
 Route::middleware('api')
     ->prefix(trim((string) config('deeplink.api_prefix', 'api/v1/deep-links'), '/'))
