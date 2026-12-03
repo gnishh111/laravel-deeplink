@@ -1,9 +1,9 @@
 <?php
 
-namespace Prognostic\LaravelDeepLink\Tests;
+namespace CodeCraft\LaravelDeepLink\Tests;
 
 use Illuminate\Foundation\Auth\User;
-use Prognostic\LaravelDeepLink\Services\DeepLinkService;
+use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
 
 class DeepLinkTest extends TestCase
 {

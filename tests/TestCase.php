@@ -1,10 +1,10 @@
 <?php
 
-namespace Prognostic\LaravelDeepLink\Tests;
+namespace CodeCraft\LaravelDeepLink\Tests;
 
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Orchestra\Testbench\TestCase as Orchestra;
-use Prognostic\LaravelDeepLink\DeepLinkServiceProvider;
+use CodeCraft\LaravelDeepLink\DeepLinkServiceProvider;
 
 abstract class TestCase extends Orchestra
 {

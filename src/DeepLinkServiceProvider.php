@@ -1,9 +1,9 @@
 <?php
 
-namespace Prognostic\LaravelDeepLink;
+namespace CodeCraft\LaravelDeepLink;
 
 use Illuminate\Support\ServiceProvider;
-use Prognostic\LaravelDeepLink\Services\DeepLinkService;
+use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
 
 class DeepLinkServiceProvider extends ServiceProvider
 {

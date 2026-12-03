@@ -1,5 +1,5 @@
 {
-    "name": "prognostic/laravel-deeplink",
+    "name": "codecraft/laravel-deeplink",
     "description": "Reusable Laravel package for short deep links, Android App Links (assetlinks.json), iOS Universal Links (apple-app-site-association), and branded store fallbacks.",
     "type": "library",
     "license": "MIT",
@@ -25,21 +25,21 @@
     },
     "autoload": {
         "psr-4": {
-            "Prognostic\\LaravelDeepLink\\": "src/"
+            "CodeCraft\\LaravelDeepLink\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Prognostic\\LaravelDeepLink\\Tests\\": "tests/"
+            "CodeCraft\\LaravelDeepLink\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Prognostic\\LaravelDeepLink\\DeepLinkServiceProvider"
+                "CodeCraft\\LaravelDeepLink\\DeepLinkServiceProvider"
             ],
             "aliases": {
-                "DeepLink": "Prognostic\\LaravelDeepLink\\Facades\\DeepLink"
+                "DeepLink": "CodeCraft\\LaravelDeepLink\\Facades\\DeepLink"
             }
         }
     },

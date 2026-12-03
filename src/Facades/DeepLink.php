@@ -1,9 +1,9 @@
 <?php
 
-namespace Prognostic\LaravelDeepLink\Facades;
+namespace CodeCraft\LaravelDeepLink\Facades;
 
 use Illuminate\Support\Facades\Facade;
-use Prognostic\LaravelDeepLink\Services\DeepLinkService;
+use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
 
 /**
  * @method static string buildTargetPath(string $target, ?string $screen = null, array $params = [])
@@ -14,7 +14,7 @@ use Prognostic\LaravelDeepLink\Services\DeepLinkService;
  * @method static array|null forUserReferral(object $user)
  * @method static string forAppOpen(?int $userId = null)
  *
- * @see \Prognostic\LaravelDeepLink\Services\DeepLinkService
+ * @see \CodeCraft\LaravelDeepLink\Services\DeepLinkService
  */
 class DeepLink extends Facade
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace Prognostic\LaravelDeepLink\Http\Controllers;
+namespace CodeCraft\LaravelDeepLink\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\Routing\Controller;
 use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
-use Prognostic\LaravelDeepLink\Services\DeepLinkService;
+use CodeCraft\LaravelDeepLink\Services\DeepLinkService;
 
 class LinkController extends Controller
 {
@@ -79,10 +79,10 @@ class LinkController extends Controller
         if (stripos($userAgent, 'Android') !== false && $androidPackage !== '') {
             return redirect()->away(
                 'intent://' . $targetPath
-                . '#Intent;scheme=' . $scheme
-                . ';package=' . $androidPackage
-                . ';S.browser_fallback_url=' . rawurlencode($playStoreUrl)
-                . ';end'
+                    . '#Intent;scheme=' . $scheme
+                    . ';package=' . $androidPackage
+                    . ';S.browser_fallback_url=' . rawurlencode($playStoreUrl)
+                    . ';end'
             );
         }
 
