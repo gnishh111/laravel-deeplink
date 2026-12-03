@@ -1,5 +1,5 @@
 {
-    "name": "codecraft/laravel-deeplink",
+    "name": "codelabs/laravel-deeplink",
     "description": "Reusable Laravel package for short deep links, Android App Links (assetlinks.json), iOS Universal Links (apple-app-site-association), and branded store fallbacks.",
     "type": "library",
     "license": "MIT",
